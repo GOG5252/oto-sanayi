@@ -4,3 +4,9 @@ h1{font-size:28px;line-height:1.25;margin:0 0 4px}h2{font-size:20px;margin:28px 
 .meta{color:#5b6472;font-size:15px;margin:0 0 24px}a{color:#b4541f}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid #d9ccb5;padding:8px 6px;text-align:left;vertical-align:top}
 nav{font-size:15px;margin-bottom:24px}nav a{margin-right:14px}
+
+h3{font-size:17px;margin:18px 0 2px}h3+p{margin:0}
+.hero{display:flex;gap:18px;align-items:center}.hero img{border-radius:22px;flex:none}.hero p{margin:4px 0 0}
+.store{display:inline-block;background:#1d4e89;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;margin:14px 0}
+.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}.shots img{height:440px;width:auto;border-radius:14px;flex:none}
+main>nav{margin:32px 0 12px}
